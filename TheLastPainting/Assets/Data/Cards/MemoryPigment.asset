@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4aaa42bafb30c146be667d75bc82d78, type: 3}
+  m_Name: MemoryPigment
+  m_EditorClassIdentifier: 
+  id: MemoryPigment
+  displayName: "\u8A18\u61B6\u984F\u6599"
+  description: "\u80FD\u5920\u5C07\u73CD\u8CB4\u56DE\u61B6\u5C01\u5B58\u5728\u756B\u5E03\u4E2D\u7684\u7279\u6B8A\u984F\u6599\u3002"
+  artwork: {fileID: 21300000, guid: b1ba5db59b6883f42a09a4eab4aea34a, type: 3}
+  canDiscard: 0
