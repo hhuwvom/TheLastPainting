@@ -1,0 +1,31 @@
+# Unity-generated caches and local settings
+/TheLastExhibition/[Ll]ibrary/
+/TheLastExhibition/[Tt]emp/
+/TheLastExhibition/[Oo]bj/
+/TheLastExhibition/[Ll]ogs/
+/TheLastExhibition/[Uu]ser[Ss]ettings/
+
+# Build outputs and captures
+/TheLastExhibition/[Bb]uild/
+/TheLastExhibition/[Bb]uilds/
+/TheLastExhibition/MemoryCaptures/
+/TheLastExhibition/Recordings/
+
+# Local IDE settings
+/TheLastExhibition/.idea/
+/TheLastExhibition/.vs/
+
+# Unity-generated solution and project files (project root only)
+/TheLastExhibition/*.csproj
+/TheLastExhibition/*.sln
+/TheLastExhibition/*.slnx
+
+# Editor user files
+*.user
+*.suo
+*.userprefs
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini

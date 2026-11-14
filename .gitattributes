@@ -1,0 +1,60 @@
+# Normalize detected text files to LF in the repository and working tree.
+* text=auto eol=lf
+
+# Known text formats
+*.cs text
+*.md text
+*.json text
+*.txt text
+*.yaml text
+*.yml text
+*.uxml text
+*.uss text
+*.shader text
+*.cginc text
+*.hlsl text
+*.meta text
+*.unity text
+*.prefab text
+*.asmdef text
+*.asmref text
+.gitattributes text
+.gitignore text
+
+# Unity .asset files may be text or binary: keep automatic detection.
+*.asset text=auto
+
+# Binary assets: never convert line endings.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.bmp binary
+*.tga binary
+*.tif binary
+*.tiff binary
+*.psd binary
+*.exr binary
+*.hdr binary
+*.ico binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.aif binary
+*.aiff binary
+*.mp4 binary
+*.mov binary
+*.webm binary
+*.fbx binary
+*.blend binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.dll binary
+*.exe binary
+*.pdb binary
+*.zip binary
+*.7z binary
+*.unitypackage binary
+*.pdf binary
